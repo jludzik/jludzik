@@ -13,5 +13,4 @@ Currently working with **ADALM-Pluto SDR, DSP and Python** as part of my MSc the
 ### Selected work
 
 - 📟 **ESP32 E-Paper Kraków Departure Board** – embedded C, ESP-IDF, Wi-Fi, SPI
-- ⚡ **Adaptive data transmission using the G3-PLC protocol - Engineering Thesis** – OFDM, interference analysis, FER/RSSI/SNR, laboratory measurements
 - 📡 **Wideband radio transmission monitoring and classification using SDR technology – MSc Thesis (in progress)** – SDR spectrum monitoring and radio transmission classification
